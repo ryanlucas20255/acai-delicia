@@ -1,0 +1,28 @@
+/* Esconde o checkbox original */
+.checkbox-oculto {
+    display: none;
+}
+
+/* Esconde a aba do carrinho por padrão */
+.aba-carrinho {
+    display: none;
+    /* Adicione aqui os estilos para a posição, cor, etc. */
+    transition: all 0.3s ease-in-out;
+    /* Para a animação de transição */
+}
+
+/* Estilos para o botão (label) */
+.btn-carrinho {
+    cursor: pointer;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+/* Mostra a aba do carrinho quando o checkbox estiver marcado */
+#toggle-carrinho:checked~.aba-carrinho {
+    display: block;
+    /* Ou use transform, opacity, etc. para uma animação mais suave */
+}

@@ -1,0 +1,121 @@
+:root {
+    --brand-dark: #a509ff;
+    --brand-accent: #7a3fa3;
+    --text-on-dark: #ffffff;
+    --card-bg: #ffffff;
+    --page-bg: #fafafa;
+    --border-card: rgba(0, 0, 0, 0.08);
+    --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.08);
+    --cta-green: #24c94b;
+    --cta-green-hover: #1faa40;
+    --price-old: #777;
+    --price-new: #000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--page-bg);
+    color: #1a1a1a;
+}
+
+header {
+    background-color: var(--brand-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+}
+
+.logotipo {
+    width: 180px;
+    height: auto;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.logotipo:hover {
+    transform: rotateY(15deg) scale(1.03);
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-link-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 34px;
+    padding: 0 16px;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-on-dark);
+    background: transparent;
+    border-radius: 999px;
+    cursor: pointer;
+    text-decoration: none;
+    line-height: 1;
+    transition: all 0.4s ease;
+}
+
+.nav-link-btn:hover {
+
+    box-shadow: 0 5px 0 var(--brand-accent);
+    transform: translateY(-5px);
+}
+
+
+footer {
+    margin-top: auto;
+    background-color: var(--brand-dark);
+    color: var(--text-on-dark);
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.whatsapp:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.facebook:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+.instagram:hover {
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+footer p,
+footer img {
+    padding: 10px;
+}
+
+
+.contato img {
+    transition: transform 0.2s;
+}
+
+.mapa-container{
+    margin-top: 50px;
+    display: flex;
+    justify-self: center;
+    padding: 20px;
+    background-color: var(--brand-dark);
+    border-radius: 20px;
+}
